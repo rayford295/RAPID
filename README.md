@@ -162,9 +162,23 @@ RAPID/
 
 ## Citation
 
-Paper: [https://arxiv.org/abs/2606.21819](https://arxiv.org/abs/2606.21819)
+Yifan Yang, Wenjing Gong, Kaili Zhang, Lei Zou, Zhengzhong Tu, Hao Li, Zongrong Li, and Xinyue Ye. 2026. RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery. In *The 34th ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL '26), November 3–6, 2026, Riverside, CA, USA.* ACM, New York, NY, USA, 12 pages. https://doi.org/10.1145/3841645.3843346
 
-Yang, Y., Gong, W., Zhang, K., Zou, L., Tu, Z., Li, H., Li, Z., & Ye, X. (2026). RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery. ArXiv. [https://arxiv.org/abs/2606.21819](https://arxiv.org/abs/2606.21819)
+```bibtex
+@inproceedings{yang2026rapid,
+  author    = {Yang, Yifan and Gong, Wenjing and Zhang, Kaili and Zou, Lei and Tu, Zhengzhong and Li, Hao and Li, Zongrong and Ye, Xinyue},
+  title     = {{RAPID}: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery},
+  booktitle = {Proceedings of the 34th ACM International Conference on Advances in Geographic Information Systems},
+  series    = {SIGSPATIAL '26},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Riverside, CA, USA},
+  doi       = {10.1145/3841645.3843346}
+}
+```
+
+Preprint: [arXiv:2606.21819](https://arxiv.org/abs/2606.21819).
 
 ---
 
